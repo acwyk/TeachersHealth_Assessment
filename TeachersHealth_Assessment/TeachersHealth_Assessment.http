@@ -1,0 +1,20 @@
+@TeachersHealth_Assessment_HostAddress = http://localhost:5124
+
+GET {{TeachersHealth_Assessment_HostAddress}}/Plan/
+Accept: application/json
+
+###
+
+Post {{TeachersHealth_Assessment_HostAddress}}/Plan/
+Accept: application/json
+
+{
+  "id": "c993af6f-64ac-4a49-8809-8341569e237b",
+  PlanName: "Complete Coverage",
+  LevelOfCoverage: "Gold",
+  "HospitalCoverage": true,
+  ExtrasIncluded: true,
+  Premium: 1500
+}
+
+###
